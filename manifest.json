@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Xadrez Flutuante",
+  "version": "0.2.0",
+  "description": "Jogue no tabuleiro do Chess.com em uma janela flutuante e redimensionável.",
+  "minimum_chrome_version": "123",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["https://www.chess.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Xadrez Flutuante",
+    "default_icon": { "16": "icons/chess-16.png", "32": "icons/chess-32.png" }
+  },
+  "icons": {
+    "16": "icons/chess-16.png",
+    "48": "icons/chess-48.png",
+    "128": "icons/chess-128.png"
+  }
+}
